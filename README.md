@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shopy4Kart - Ultra-Fast E-commerce Platform
 
 🚀 **A modern, full-stack e-commerce platform with 10-minute delivery simulation**
@@ -271,3 +272,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Made with ❤️ for the future of e-commerce**
 
 🚀 **Start shopping in 10 minutes!**
+=======
+# SHOPY4KART
+>>>>>>> 8b6d90a75e6e857a5b26dc165ce0dfab3dcfbe28
