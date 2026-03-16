@@ -1,0 +1,32 @@
+{
+  "name": "shopy4kart-complete",
+  "version": "1.0.0",
+  "description": "Complete Shopy4Kart E-commerce Platform - Better than Flipkart",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && pip install -r requirements.txt && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && python app.py",
+    "frontend": "cd frontend && npm run dev", 
+    "start": "npm run dev",
+    "build": "cd frontend && npm run build",
+    "setup": "npm run install-all && npm run init-data",
+    "init-data": "timeout 10 && curl -X POST http://localhost:5000/api/init-data || echo 'Backend starting...'",
+    "test": "cd frontend && npm test"
+  },
+  "keywords": [
+    "ecommerce",
+    "nextjs",
+    "flask",
+    "shopping",
+    "fast-delivery"
+  ],
+  "author": "Shopy4Kart Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

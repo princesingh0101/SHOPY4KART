@@ -1,0 +1,73 @@
+Build a full-stack e-commerce web application called "Shopy4Kart" — a fast, smart, 10-minute shopping platform similar to Flipkart, Amazon, and Blinkit, where users can browse, buy, and receive products in record time.
+
+### Core Tech Stack
+- Frontend: Next.js (React framework for routing, SSR, and optimized performance)
+- Backend: Flask (Python) with REST API endpoints
+- Database: MongoDB (for scalable, document-based product and user data)
+- Styling: Modern, responsive design using Tailwind CSS or Bootstrap (choose the best for visual appeal)
+- Animation: Use high-quality CSS transitions, GSAP, or Framer Motion for smooth effects
+- AI/ML: Product image auto-generation and content personalization using Python and AI models (e.g., Stable Diffusion API or DALL·E API for product images)
+- Deployment: Deploy frontend on Vercel or Netlify, backend on Render/Heroku, and MongoDB on Atlas
+
+### Frontend Requirements (Next.js)
+1. Responsive UI with modern, clean layout and dark/light mode toggle.
+2. Landing page with animated product showcase, search bar, and CTA buttons.
+3. Browse category sections (Electronics, Fashion, Groceries, etc.).
+4. Product cards with:
+   - Auto-generated images
+   - Ratings, discounts, prices
+   - Add-to-cart and Quick-view animations
+5. Real-time cart updates using context or Redux for state management.
+6. Checkout page with payment simulation, address input, and order summary.
+7. “10-Minute Delivery” tracker animation after checkout.
+8. Product recommendation carousel using AI.
+9. Login/Register page with animations and validation.
+10. User dashboard with order history, profile picture, wishlist, etc.
+
+### Backend Requirements (Flask + Python)
+1. RESTful API endpoints for:
+   - User registration, login, and authentication (JWT-based)
+   - Product listing, filtering, search, and CRUD (admin)
+   - Cart and order management
+   - Payment simulation logic
+2. Integration with MongoDB using PyMongo or Motor (async).
+3. Python script/API to auto-generate product descriptions and images using AI.
+4. Endpoint for “10-minute delivery timer” simulation logic.
+5. Error handling, input validation, and logging.
+
+### Database Schema (MongoDB)
+- Users: username, email, password (hashed), address, orders
+- Products: title, description, category, price, stock, AI-image-URL
+- Orders: userID, items, total, status, createdAt, delivery ETA
+- Reviews: productID, userID, rating, comment, date
+
+### Additional Features
+- Search suggestions and filters (price, rating, category)
+- Shimmer loading and skeleton screens for better UX
+- Admin panel for adding/editing products and tracking orders
+- AI chatbot for customer support (optional integration)
+- Push notifications for order updates
+- SEO-friendly meta tags and Open Graph details
+- 404 and maintenance pages with animation
+
+### Design and Animation
+- Use Tailwind's utility-first approach for responsiveness.
+- Use CSS keyframes or Framer Motion for transitions on hover and scroll.
+- Include Lottie animations for “Order Success” and “Delivery Tracking”.
+- Animated background gradients and parallax effects.
+
+### Additional Setup
+- Use .env file to store MongoDB URI, API keys, and Flask secret key.
+- Use CORS properly to connect Next.js frontend to Flask backend.
+- Integrate caching (Redis or in-memory) for faster data fetch.
+- Include unit tests for backend and snapshot tests for frontend.
+
+### Output Expectations
+- Complete project structure with frontend, backend, and DB integration.
+- Responsive, animated, modern UI similar to Blinkit’s minimalist design.
+- Working product flow: login → browse → add to cart → checkout → delivery.
+- AI-generated sample product data and images.
+
+### Goal
+Build a visually appealing, ultra-fast, AI-powered shopping platform that recreates the real-world experience of instant shopping apps (like Amazon, Flipkart, or Blinkit) with high-performance backend and auto product generation.
+
